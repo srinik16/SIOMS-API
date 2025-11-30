@@ -1,0 +1,1 @@
+EF Core migrations will be created when you run `dotnet ef migrations add InitialCreate` and applied at startup. Ensure the dotnet-ef tool is installed and the connection string in Program.cs points to your SQL Server instance.
